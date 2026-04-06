@@ -1,0 +1,9 @@
+# Terraform local cache and state
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfplan
+*.tfvars
+# Local IDE / OS files
+*.swp
+.DS_Store
